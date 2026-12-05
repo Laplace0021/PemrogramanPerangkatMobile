@@ -70,8 +70,6 @@ class _LoginScreenState extends State<LoginScreen> {
 }
   @override
   Widget build(BuildContext context) {
-    final cs = Theme.of(context).colorScheme;
-
     return Scaffold(
       backgroundColor: const Color(0xFF1A1A3E), // Deep night blue
       body: Stack(

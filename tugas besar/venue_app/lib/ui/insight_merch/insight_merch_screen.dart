@@ -116,10 +116,85 @@ class _InsightMerchScreenState extends State<InsightMerchScreen> {
                 const SizedBox(height: 16),
                 for (final z in _viewModel.zones)
                   _ZoneTrafficRow(zone: z, completed: _viewModel.completedCountForZone(z.id), total: _viewModel.totalCountForZone(z.id)),
+
+                if (_viewModel.analyticsInsights.isNotEmpty) ...[
+                  const SizedBox(height: 24),
+                  const Text('Insight Pergerakan Pengunjung', style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800)),
+                  const SizedBox(height: 12),
+                  for (final insight in _viewModel.analyticsInsights)
+                    _InsightInfoCard(insight: insight),
+                ],
+
+                if (_viewModel.merchInsights.isNotEmpty) ...[
+                  const SizedBox(height: 24),
+                  const Text('Tier Merchandise Tersedia', style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800)),
+                  const SizedBox(height: 12),
+                  for (final merch in _viewModel.merchInsights)
+                    _InsightInfoCard(insight: merch),
+                ],
               ],
             );
           },
         ),
+      ),
+    );
+  }
+}
+
+class _InsightInfoCard extends StatelessWidget {
+  final ParkInsight insight;
+  const _InsightInfoCard({required this.insight});
+
+  @override
+  Widget build(BuildContext context) {
+    final cs = Theme.of(context).colorScheme;
+    final isMerch = insight.isMerch;
+    return Container(
+      margin: const EdgeInsets.only(bottom: 12),
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(20),
+        border: Border.all(color: cs.outlineVariant.withValues(alpha: 0.4)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              if (isMerch) ...[
+                Text(insight.emoji, style: const TextStyle(fontSize: 20)),
+                const SizedBox(width: 8),
+              ],
+              Expanded(
+                child: Text(
+                  insight.title,
+                  style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15),
+                ),
+              ),
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                decoration: BoxDecoration(
+                  color: isMerch ? cs.secondaryContainer : cs.primary.withValues(alpha: 0.1),
+                  borderRadius: BorderRadius.circular(99),
+                ),
+                child: Text(
+                  insight.metricLabel,
+                  style: TextStyle(
+                    fontSize: 11,
+                    fontWeight: FontWeight.w700,
+                    color: isMerch ? cs.onSecondaryContainer : cs.primary,
+                  ),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 6),
+          Text(
+            insight.summary,
+            style: TextStyle(fontSize: 13, color: cs.onSurfaceVariant, height: 1.4),
+          ),
+        ],
       ),
     );
   }

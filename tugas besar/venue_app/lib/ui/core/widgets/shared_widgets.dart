@@ -40,39 +40,52 @@ class MissionCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final cs = Theme.of(context).colorScheme;
     final done = mission.isCompleted;
+    final repo = context.read<ParkMissionRepository>();
 
     return Card(
       color: Colors.white,
       margin: const EdgeInsets.only(bottom: 12),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(24),
-        onTap: () => showMissionPhotoSheet(context, mission, zoneName: zoneName, repo: context.read<ParkMissionRepository>()),
-        child: Padding(
-          padding: const EdgeInsets.all(16),
-          child: Row(
-            children: [
-              AnimatedContainer(
-                duration: const Duration(milliseconds: 300),
-                width: 50, height: 50,
-                decoration: BoxDecoration(
-                  color: done ? const Color(0xFFDCFCE7) : cs.secondaryContainer,
-                  borderRadius: BorderRadius.circular(16),
-                ),
-                child: Icon(done ? Icons.check_circle_rounded : Icons.camera_alt_rounded, color: done ? const Color(0xFF16A34A) : cs.onSecondaryContainer, size: 26),
-              ),
-              const SizedBox(width: 16),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(mission.title, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16, decoration: done ? TextDecoration.lineThrough : null, color: done ? cs.onSurfaceVariant : cs.onSurface)),
-                    const SizedBox(height: 4),
-                    Text([if (zoneName != null) '📍 $zoneName', '+${mission.pointsReward} Pts'].join('  •  '), style: TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: done ? cs.onSurfaceVariant : cs.primary)),
-                  ],
-                ),
-              ),
-              Icon(Icons.chevron_right_rounded, color: cs.outlineVariant),
-            ],
+      child: CheckboxListTile(
+        value: done,
+        onChanged: (_) => repo.toggleMission(mission.id),
+        controlAffinity: ListTileControlAffinity.leading,
+        activeColor: cs.primary,
+        checkboxShape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(6),
+        ),
+        contentPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+        title: Text(
+          mission.title,
+          style: TextStyle(
+            fontWeight: FontWeight.w800,
+            fontSize: 15,
+            decoration: done ? TextDecoration.lineThrough : null,
+            color: done ? cs.onSurfaceVariant : cs.onSurface,
+          ),
+        ),
+        subtitle: Padding(
+          padding: const EdgeInsets.only(top: 4),
+          child: Text(
+            [if (zoneName != null) '📍 $zoneName', '+${mission.pointsReward} Pts']
+                .join('  •  '),
+            style: TextStyle(
+              fontSize: 13,
+              fontWeight: FontWeight.w700,
+              color: done ? cs.onSurfaceVariant : cs.primary,
+            ),
+          ),
+        ),
+        secondary: IconButton(
+          tooltip: 'Bukti Foto Misi',
+          onPressed: () => showMissionPhotoSheet(
+            context,
+            mission,
+            zoneName: zoneName,
+            repo: repo,
+          ),
+          icon: Icon(
+            done ? Icons.photo_library_rounded : Icons.camera_alt_rounded,
+            color: done ? const Color(0xFF16A34A) : cs.primary,
           ),
         ),
       ),
