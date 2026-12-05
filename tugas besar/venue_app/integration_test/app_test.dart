@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
-import 'package:park_flow/app.dart';
-import 'package:park_flow/config/dependencies.dart';
+import 'package:wonderpass/app.dart';
+import 'package:wonderpass/config/dependencies.dart';
 
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
@@ -15,7 +15,7 @@ void main() {
     await tester.pumpAndSettle();
 
     // 1. Login sebagai admin
-    expect(find.text('Trove'), findsOneWidget);
+    expect(find.text('WonderPass'), findsOneWidget);
     await tester.ensureVisible(find.text('admin'));
     await tester.tap(find.text('admin'));
     await tester.pump();

@@ -1,10 +1,10 @@
 import 'package:flutter/foundation.dart';
-import 'package:park_flow/data/repositories/park_zone_repository.dart';
-import 'package:park_flow/data/repositories/park_mission_repository.dart';
-import 'package:park_flow/data/repositories/park_insight_repository.dart';
-import 'package:park_flow/domain/models/park_zone.dart';
-import 'package:park_flow/domain/models/park_mission.dart';
-import 'package:park_flow/domain/models/park_insight.dart';
+import 'package:wonderpass/data/repositories/park_zone_repository.dart';
+import 'package:wonderpass/data/repositories/park_mission_repository.dart';
+import 'package:wonderpass/data/repositories/park_insight_repository.dart';
+import 'package:wonderpass/domain/models/park_zone.dart';
+import 'package:wonderpass/domain/models/park_mission.dart';
+import 'package:wonderpass/domain/models/park_insight.dart';
 
 class HomeViewModel extends ChangeNotifier {
   final ParkZoneRepository _zoneRepository;

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:park_flow/domain/models/park_insight.dart';
+import 'package:wonderpass/domain/models/park_insight.dart';
 
 const _gradients = <List<Color>>[
   [Color(0xFF1E3A8A), Color(0xFF3B82F6)],

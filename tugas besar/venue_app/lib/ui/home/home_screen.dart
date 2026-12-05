@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:park_flow/data/repositories/auth_repository.dart';
-import 'package:park_flow/data/repositories/park_zone_repository.dart';
-import 'package:park_flow/data/repositories/park_mission_repository.dart';
-import 'package:park_flow/data/repositories/park_insight_repository.dart';
-import 'package:park_flow/domain/models/park_insight.dart';
-import 'package:park_flow/domain/models/park_mission.dart';
+import 'package:wonderpass/data/repositories/auth_repository.dart';
+import 'package:wonderpass/data/repositories/park_zone_repository.dart';
+import 'package:wonderpass/data/repositories/park_mission_repository.dart';
+import 'package:wonderpass/data/repositories/park_insight_repository.dart';
+import 'package:wonderpass/domain/models/park_insight.dart';
+import 'package:wonderpass/domain/models/park_mission.dart';
 import '../core/widgets/floor_map.dart';
 import '../core/widgets/merch_gallery.dart';
 import '../core/widgets/shared_widgets.dart';

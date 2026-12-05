@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
-import 'package:park_flow/data/repositories/park_insight_repository.dart';
-import 'package:park_flow/data/repositories/park_mission_repository.dart';
-import 'package:park_flow/domain/models/park_insight.dart';
+import 'package:wonderpass/data/repositories/park_insight_repository.dart';
+import 'package:wonderpass/data/repositories/park_mission_repository.dart';
+import 'package:wonderpass/domain/models/park_insight.dart';
 
 class MerchGalleryViewModel extends ChangeNotifier {
   final ParkInsightRepository _insightRepository;

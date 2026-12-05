@@ -1,5 +1,5 @@
-name: park_flow
-description: Disneyland Park Flow - eksplorasi land, misi foto, dan galeri merch.
+name: wonderpass
+description: WonderPass - Disneyland Park Explorer (eksplorasi land, misi foto, dan galeri merch).
 publish_to: 'none'
 version: 1.2.0+3
 

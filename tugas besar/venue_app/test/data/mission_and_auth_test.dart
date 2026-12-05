@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:park_flow/data/repositories/auth_repository.dart';
-import 'package:park_flow/data/repositories/park_mission_repository.dart';
-import 'package:park_flow/data/services/park_flow_service.dart';
+import 'package:wonderpass/data/repositories/auth_repository.dart';
+import 'package:wonderpass/data/repositories/park_mission_repository.dart';
+import 'package:wonderpass/data/services/park_flow_service.dart';
 
 void main() {
   group('ParkMissionRepository', () {

@@ -1,5 +1,5 @@
 import 'package:flutter/foundation.dart';
-import 'package:park_flow/domain/models/park_mission.dart';
+import 'package:wonderpass/domain/models/park_mission.dart';
 import '../services/park_flow_service.dart';
 
 class ParkMissionRepository extends ChangeNotifier {

@@ -1,5 +1,5 @@
 import 'package:flutter/foundation.dart';
-import 'package:park_flow/data/repositories/auth_repository.dart';
+import 'package:wonderpass/data/repositories/auth_repository.dart';
 
 class LoginViewModel extends ChangeNotifier {
   final AuthRepository _auth;

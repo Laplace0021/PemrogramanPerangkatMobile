@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:park_flow/data/repositories/park_mission_repository.dart';
-import 'package:park_flow/domain/models/park_mission.dart';
-import 'package:park_flow/domain/models/park_zone.dart';
+import 'package:wonderpass/data/repositories/park_mission_repository.dart';
+import 'package:wonderpass/domain/models/park_mission.dart';
+import 'package:wonderpass/domain/models/park_zone.dart';
 import 'mission_photo_sheet.dart';
 
 IconData categoryIcon(String category) => switch (category) {

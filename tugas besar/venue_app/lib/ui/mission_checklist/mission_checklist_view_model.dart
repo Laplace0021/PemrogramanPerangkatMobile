@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
-import 'package:park_flow/data/repositories/park_mission_repository.dart';
-import 'package:park_flow/data/repositories/park_zone_repository.dart';
-import 'package:park_flow/domain/models/park_mission.dart';
+import 'package:wonderpass/data/repositories/park_mission_repository.dart';
+import 'package:wonderpass/data/repositories/park_zone_repository.dart';
+import 'package:wonderpass/domain/models/park_mission.dart';
 
 class MissionChecklistViewModel extends ChangeNotifier {
   final ParkMissionRepository _missionRepository;

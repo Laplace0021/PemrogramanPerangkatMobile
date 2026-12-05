@@ -1,4 +1,4 @@
-import 'package:park_flow/domain/models/park_insight.dart';
+import 'package:wonderpass/domain/models/park_insight.dart';
 import '../services/park_flow_service.dart';
 
 class ParkInsightRepository {

@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:park_flow/data/repositories/auth_repository.dart';
-import 'package:park_flow/data/repositories/park_mission_repository.dart';
-import 'package:park_flow/ui/home/home_screen.dart';
-import 'package:park_flow/ui/zona_list/zona_list_screen.dart';
-import 'package:park_flow/ui/mission_checklist/mission_checklist_screen.dart';
-import 'package:park_flow/ui/merch_gallery/merch_gallery_screen.dart';
-import 'package:park_flow/ui/insight_merch/insight_merch_screen.dart';
+import 'package:wonderpass/data/repositories/auth_repository.dart';
+import 'package:wonderpass/data/repositories/park_mission_repository.dart';
+import 'package:wonderpass/ui/home/home_screen.dart';
+import 'package:wonderpass/ui/zona_list/zona_list_screen.dart';
+import 'package:wonderpass/ui/mission_checklist/mission_checklist_screen.dart';
+import 'package:wonderpass/ui/merch_gallery/merch_gallery_screen.dart';
+import 'package:wonderpass/ui/insight_merch/insight_merch_screen.dart';
 
 class AppShell extends StatefulWidget {
   const AppShell({super.key});

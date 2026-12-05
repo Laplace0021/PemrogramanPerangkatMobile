@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:provider/provider.dart';
-import 'package:park_flow/data/repositories/auth_repository.dart';
-import 'package:park_flow/ui/auth/login_screen.dart';
-import 'package:park_flow/ui/core/shell/app_shell.dart';
+import 'package:wonderpass/data/repositories/auth_repository.dart';
+import 'package:wonderpass/ui/auth/login_screen.dart';
+import 'package:wonderpass/ui/core/shell/app_shell.dart';
 
 class ParkFlowApp extends StatelessWidget {
   const ParkFlowApp({super.key});
@@ -28,7 +28,7 @@ class ParkFlowApp extends StatelessWidget {
     );
 
     return MaterialApp(
-      title: 'park_flow · Disneyland',
+      title: 'wonderpass · Disneyland',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,

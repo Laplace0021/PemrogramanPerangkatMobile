@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:park_flow/domain/models/park_zone.dart';
+import 'package:wonderpass/domain/models/park_zone.dart';
 import 'shared_widgets.dart';
 
 class FloorMap extends StatelessWidget {

@@ -1,7 +1,7 @@
-import 'package:park_flow/domain/models/app_user.dart';
-import 'package:park_flow/domain/models/park_insight.dart';
-import 'package:park_flow/domain/models/park_mission.dart';
-import 'package:park_flow/domain/models/park_zone.dart';
+import 'package:wonderpass/domain/models/app_user.dart';
+import 'package:wonderpass/domain/models/park_insight.dart';
+import 'package:wonderpass/domain/models/park_mission.dart';
+import 'package:wonderpass/domain/models/park_zone.dart';
 
 class _Account {
   final String password;

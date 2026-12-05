@@ -1,5 +1,5 @@
 import 'package:flutter/foundation.dart';
-import 'package:park_flow/domain/models/app_user.dart';
+import 'package:wonderpass/domain/models/app_user.dart';
 import '../services/park_flow_service.dart';
 
 class AuthRepository extends ChangeNotifier {

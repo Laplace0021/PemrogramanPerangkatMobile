@@ -1,10 +1,10 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:park_flow/data/repositories/park_insight_repository.dart';
-import 'package:park_flow/data/repositories/park_mission_repository.dart';
-import 'package:park_flow/data/repositories/park_zone_repository.dart';
-import 'package:park_flow/data/services/park_flow_service.dart';
-import 'package:park_flow/domain/models/park_insight.dart';
-import 'package:park_flow/ui/insight_merch/insight_merch_view_model.dart';
+import 'package:wonderpass/data/repositories/park_insight_repository.dart';
+import 'package:wonderpass/data/repositories/park_mission_repository.dart';
+import 'package:wonderpass/data/repositories/park_zone_repository.dart';
+import 'package:wonderpass/data/services/park_flow_service.dart';
+import 'package:wonderpass/domain/models/park_insight.dart';
+import 'package:wonderpass/ui/insight_merch/insight_merch_view_model.dart';
 
 class FakeInsightRepository implements ParkInsightRepository {
   final List<ParkInsight> insights;

@@ -1,4 +1,4 @@
-# `park_flow` — Disneyland Park Explorer
+# `wonderpass` — Disneyland Park Explorer
 
 **Tema:** Eksplorasi & Analisis Pergerakan Pengunjung **Disneyland Park**
 (Main Street U.S.A., Fantasyland, Tomorrowland, Adventureland, Mickey's Toontown, dan Star Wars: Galaxy's Edge).
@@ -7,7 +7,7 @@ Tema ini dipilih karena taman bermain berukuran besar sering mengalami penumpuka
 
 ## Tentang Aplikasi
 
-**`park_flow` (Trove — Disneyland Park Explorer)** adalah aplikasi mobile berbasis Flutter dengan arsitektur berlapis (**View → ViewModel → Repository → Service**) untuk memandu pengunjung menjelajahi taman bermain sekaligus memantau distribusi keramaian antar-area:
+**`wonderpass` (WonderPass — Disneyland Park Explorer)** adalah aplikasi mobile berbasis Flutter dengan arsitektur berlapis (**View → ViewModel → Repository → Service**) untuk memandu pengunjung menjelajahi taman bermain sekaligus memantau distribusi keramaian antar-area:
 
 1. **Eksplorasi Denah & Zona (`Denah`):** Pengunjung dapat melihat peta interaktif taman bermain lengkap dengan indikator kepadatan warna (*Rendah*, *Sedang*, *Padat*) dan memfilter daftar land berdasarkan kategori **Wahana**, **Parade**, dan **Kuliner** menggunakan `SegmentedButton`.
 2. **Misi Interaktif & Bukti Foto (`Misi`):** Setiap land memiliki misi berhadiah *Magic Points* yang dapat langsung dicentang (`CheckboxListTile`) atau diselesaikan dengan mengunggah bukti foto. Item yang selesai otomatis berpindah ke bagian *Completed*, mengurangi badge di tab Misi, dan memperbarui poin secara real-time di seluruh aplikasi melalui `ParkMissionRepository` (`ChangeNotifier`).

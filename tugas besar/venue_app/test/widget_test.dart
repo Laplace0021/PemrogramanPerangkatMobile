@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:park_flow/app.dart';
-import 'package:park_flow/config/dependencies.dart';
+import 'package:wonderpass/app.dart';
+import 'package:wonderpass/config/dependencies.dart';
 
 void main() {
   setUpAll(() {
@@ -15,7 +15,7 @@ void main() {
         buildAppWithDependencies(child: const ParkFlowApp()),
       );
 
-      expect(find.text('Trove'), findsOneWidget);
+      expect(find.text('WonderPass'), findsOneWidget);
       expect(find.text('Discover the magic of Disneyland'), findsOneWidget);
     });
 

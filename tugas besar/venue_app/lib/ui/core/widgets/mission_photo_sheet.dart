@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:park_flow/data/repositories/park_mission_repository.dart';
-import 'package:park_flow/domain/models/park_mission.dart';
+import 'package:wonderpass/data/repositories/park_mission_repository.dart';
+import 'package:wonderpass/domain/models/park_mission.dart';
 
 /// Sheet bukti foto misi. Saat ini hanya UI: foto disimulasikan sebagai
 /// placeholder (belum memakai kamera/galeri sungguhan).

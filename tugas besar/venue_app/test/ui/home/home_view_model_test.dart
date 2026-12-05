@@ -1,9 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:park_flow/data/repositories/park_insight_repository.dart';
-import 'package:park_flow/data/repositories/park_mission_repository.dart';
-import 'package:park_flow/data/repositories/park_zone_repository.dart';
-import 'package:park_flow/data/services/park_flow_service.dart';
-import 'package:park_flow/ui/home/home_view_model.dart';
+import 'package:wonderpass/data/repositories/park_insight_repository.dart';
+import 'package:wonderpass/data/repositories/park_mission_repository.dart';
+import 'package:wonderpass/data/repositories/park_zone_repository.dart';
+import 'package:wonderpass/data/services/park_flow_service.dart';
+import 'package:wonderpass/ui/home/home_view_model.dart';
 
 void main() {
   group('HomeViewModel', () {

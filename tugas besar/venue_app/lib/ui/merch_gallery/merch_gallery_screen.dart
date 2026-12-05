@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:park_flow/data/repositories/park_insight_repository.dart';
-import 'package:park_flow/data/repositories/park_mission_repository.dart';
+import 'package:wonderpass/data/repositories/park_insight_repository.dart';
+import 'package:wonderpass/data/repositories/park_mission_repository.dart';
 import '../core/widgets/merch_gallery.dart';
 import 'merch_gallery_view_model.dart';
 

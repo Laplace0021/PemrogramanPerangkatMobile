@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:park_flow/data/repositories/auth_repository.dart';
+import 'package:wonderpass/data/repositories/auth_repository.dart';
 import 'login_view_model.dart';
 
 class LoginScreen extends StatefulWidget {
@@ -95,7 +95,7 @@ class _LoginScreenState extends State<LoginScreen> {
                       child: const Text('🏰', style: TextStyle(fontSize: 48)),
                     ),
                     const SizedBox(height: 24),
-                    Text('Trove', // Atau nama aplikasi pilihan Anda
+                    Text('WonderPass', // Atau nama aplikasi pilihan Anda
                         style: Theme.of(context).textTheme.headlineLarge?.copyWith(
                             color: Colors.white,
                             fontWeight: FontWeight.w900,
